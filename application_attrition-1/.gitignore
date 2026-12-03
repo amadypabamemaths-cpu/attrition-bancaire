@@ -1,0 +1,6 @@
+# Fichiers à ne pas envoyer sur GitHub
+modele_attrition.joblib
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

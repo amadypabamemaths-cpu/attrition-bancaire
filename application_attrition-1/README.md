@@ -12,6 +12,8 @@ Gradient Boosting optimisé, calibré (isotonique), avec un seuil d'alerte de 20
 | `entrainer_modele.py` | Entraîne le modèle et crée `modele_attrition.joblib` |
 | `clients_demo.csv` | Les 2 026 clients du jeu de test, jamais vus pendant l'entraînement |
 | `BankChurners.csv` | Le jeu de données d'origine, qui sert à entraîner le modèle |
+| `.streamlit/config.toml` | Thème de l'application (couleurs, police IBM Plex Sans) |
+| `logo.svg` | Logo affiché en haut de la barre latérale |
 | `.gitignore` | Fichiers à ne pas envoyer sur GitHub (environnement, modèle généré) |
 | `captures/` | Captures d'écran des 4 pages |
 
@@ -39,6 +41,7 @@ On peut aussi l'entraîner à part avec `python entrainer_modele.py BankChurners
 
 Ce dossier est prêt à être déposé tel quel dans un dépôt GitHub et déployé sur share.streamlit.io, avec `app.py`
 comme fichier principal et Python 3.12. Le modèle est entraîné sur le serveur au premier démarrage.
+Vérifiez que le dossier `.streamlit` est bien envoyé sur GitHub : sans lui, l'application fonctionne mais perd son thème.
 
 ## Les quatre pages
 

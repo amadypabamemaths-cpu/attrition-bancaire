@@ -1,0 +1,30 @@
+# Identité visuelle de l'application
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#245BB5"
+backgroundColor = "#F4F6F9"
+secondaryBackgroundColor = "#E8EDF4"
+textColor = "#16233F"
+borderColor = "#DDE3EC"
+dataframeBorderColor = "#DDE3EC"
+dataframeHeaderBackgroundColor = "#EEF2F7"
+font = "IBM Plex Sans:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "IBM Plex Sans:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap, sans-serif"
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+headingFontSizes = ["2.1rem", "1.35rem", "1.1rem", "1rem", "0.95rem", "0.9rem"]
+baseRadius = "8px"
+buttonRadius = "6px"
+showWidgetBorder = true
+orangeColor = "#F47230"
+blueColor = "#257DE0"
+redColor = "#C8372D"
+
+[theme.sidebar]
+backgroundColor = "#16233F"
+secondaryBackgroundColor = "#22335A"
+textColor = "#E6EBF3"
+primaryColor = "#8FB8F2"
+borderColor = "#2C3E66"
